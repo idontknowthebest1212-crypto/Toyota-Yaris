@@ -1,0 +1,1 @@
+this is for iOS only in order to download this app. You have to download the mobile config file open it in the Files app on your iPhone or iPad and then it will say profile downloaded go to settings and click the option that says profile downloaded and then follow the steps and then it should be on your home screen after that launch the app and have fun. 
